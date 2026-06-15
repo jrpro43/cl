@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>ClowAi</title>
+
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+
+</head>
+
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+
+<button class="menuBtn" onclick="toggleMenu()">☰</button>
+
+<div class="logoBox">
+<img src="https://i.postimg.cc/QNS9pwQw/file-000000002e4871faaa7275a6977b473c.png">
+<span>ClowAi</span>
+</div>
+
+</div>
+
+<!-- SIDE MENU -->
+<div id="sideMenu">
+
+<button onclick="newChat()">➕ New Chat</button>
+<button onclick="clearChat()">🗑 Clear Chat</button>
+
+<hr>
+
+<div id="chatList"></div>
+
+</div>
+
+<!-- CHAT -->
+<div id="chat"></div>
+
+<!-- INPUT -->
+<div class="bottom">
+
+<textarea id="message" rows="1" placeholder="Type message..."></textarea>
+
+<button onclick="sendMessage()">➤</button>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html> 
